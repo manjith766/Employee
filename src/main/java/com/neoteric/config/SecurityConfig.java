@@ -1,4 +1,4 @@
-package com.neoteric.config;
+package com.neoteric.Config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

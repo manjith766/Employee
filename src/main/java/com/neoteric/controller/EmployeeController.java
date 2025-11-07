@@ -1,4 +1,4 @@
-package com.neoteric.controller;
+package com.neoteric.Controller;
 
 import com.neoteric.entity.Employee;
 import com.neoteric.service.EmployeeService;
